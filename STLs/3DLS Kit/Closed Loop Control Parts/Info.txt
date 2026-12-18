@@ -1,0 +1,1 @@
+To allow easy mounting of the closed loop control to the larger motors use these to glue the mount to the motor and offset the magnet enough to reach.
